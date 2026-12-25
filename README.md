@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png" width="96" height="96" alt="flutter-rust-disk-manager Logo" />
+<img src="docs/cover.png" alt="flutter-rust-disk-manager cover" width="800" />
 
 # Disk Manager
 
