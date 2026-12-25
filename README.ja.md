@@ -9,7 +9,7 @@
 [![Release](https://img.shields.io/github/v/release/wangchaozhi/flutter-rust-disk-manager?color=007aff&label=Release)](https://github.com/wangchaozhi/flutter-rust-disk-manager/releases)
 [![Stars](https://img.shields.io/github/stars/wangchaozhi/flutter-rust-disk-manager?style=flat&color=f59e0b)](https://github.com/wangchaozhi/flutter-rust-disk-manager/stargazers)
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[简体中文](README.md) | [English](README.en.md) | **日本語**
 
 [最新版をダウンロード](https://github.com/wangchaozhi/flutter-rust-disk-manager/releases/latest)
 
